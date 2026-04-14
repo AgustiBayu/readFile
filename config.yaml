@@ -1,0 +1,23 @@
+# Pengaturan Umum Data Pipeline
+etl_settings:
+  # Nama file input
+  input_file: "Data_Materi Ajar.xlsx"
+  
+  # Path lokasi folder data
+  path:
+    raw: "data/raw"
+    staging: "data/staging"
+    final: "data/final"
+
+# Pengaturan Database (Non-sensitif)
+database_settings:
+  schema: "public"
+  # Nama tabel yang akan dibuat di PostgreSQL
+  tables:
+    tutor: "dim_tutor"
+    kelas: "dim_kelas"
+    materi: "dim_materi"
+    pembelajaran: "fact_pembelajaran"
+  # Pengaturan koneksi lainnya
+  pool_size: 5
+  timeout: 30
